@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluation: Taliambong</title>
+    <style>
+        :root { --primary: #2c3e50; --accent: #c0392b; --bg: #fdfdfd; }
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background-color: var(--bg); color: #333; line-height: 1.4; padding: 10px; }
+        .container { max-width: 800px; margin: 20px auto; background: #fff; padding: 30px; border: 1px solid #ddd; border-radius: 4px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 5px; font-size: 1.6em; text-transform: uppercase; }
+        h2 { text-align: center; color: var(--accent); margin-top: 0; font-size: 1.2em; font-weight: normal; margin-bottom: 25px; }
+        .instruction { font-size: 0.9em; font-style: italic; margin-bottom: 15px; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        .rating-legend { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); background: #f9f9f9; padding: 12px; font-size: 0.8em; border: 1px solid #eee; border-radius: 4px; margin-bottom: 20px; }
+        .section-header { background: var(--primary); color: white; padding: 6px 12px; margin: 20px 0 10px 0; font-size: 0.85em; letter-spacing: 1px; font-weight: bold; }
+        .row { display: flex; justify-content: space-between; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid #f0f0f0; }
+        .question { flex: 1; padding-right: 15px; font-size: 0.9em; }
+        .options { display: flex; gap: 10px; min-width: 180px; justify-content: flex-end; }
+        .options label { display: flex; flex-direction: column; align-items: center; font-size: 0.85em; cursor: pointer; width: 30px; }
+        textarea { width: 100%; height: 60px; margin-top: 8px; border: 1px solid #ccc; padding: 8px; box-sizing: border-box; font-family: inherit; }
+        button { width: 100%; padding: 15px; background: #27ae60; color: white; border: none; border-radius: 4px; font-size: 1.1em; font-weight: bold; cursor: pointer; margin-top: 25px; }
+        button:hover { background: #219150; }
+        @media (max-width: 600px) { .row { flex-direction: column; } .options { margin-top: 10px; justify-content: flex-start; } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>ACTIVITY EVALUATION FORM</h1>
+    <h2>Taliambong: Mga mukha ng sining sa entablado</h2>
+    
+    <p class="instruction">Please rate the activity using the POINT SCORE which best described your evaluation on the activities conducted.</p>
+
+    <div class="rating-legend">
+        <span><strong>5</strong>: EXCELLENT</span>
+        <span><strong>4</strong>: VERY SATISFACTORY</span>
+        <span><strong>3</strong>: SATISFACTORY</span>
+        <span><strong>2</strong>: FAIR</span>
+        <span><strong>1</strong>: POOR</span>
+    </div>
+
+    <form action="https://formspree.io/f/razelagoylo5@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Evaluation: Taliambong">
+
+        <!-- I. OBJECTIVES/PURPOSES -->
+        <div class="section-header">I. OBJECTIVES/PURPOSES</div>
+        <div class="row">
+            <span class="question">1. The activity is contributory to the realization of the vision, Mission, Goals and Core Values of RMMC.</span>
+            <div class="options" data-q="q1"></div>
+        </div>
+        <div class="row">
+            <span class="question">2. The activity is educationally sound, worthwhile and stimulating.</span>
+            <div class="options" data-q="q2"></div>
+        </div>
+        <div class="row">
+            <span class="question">3. The activity upholds the ideals, traditions and objectives of RMMC.</span>
+            <div class="options" data-q="q3"></div>
+        </div>
+        <div class="row">
+            <span class="question">4. The activity is contributory to the welfare of the students.</span>
+            <div class="options" data-q="q4"></div>
+        </div>
+
+        <!-- II. MANAGEMENT -->
+        <div class="section-header">II. MANAGEMENT</div>
+        <div class="row">
+            <span class="question">5. The activity place undue burdens or obligation.</span>
+            <div class="options" data-q="q5"></div>
+        </div>
+        <div class="row">
+            <span class="question">6. The activity promotes or exploit issues controversial in nature or whose advocacy is inappropriate for students.</span>
+            <div class="options" data-q="q6"></div>
+        </div>
+        <div class="row">
+            <span class="question">7. The activity is well planned and organized.</span>
+            <div class="options" data-q="q7"></div>
+        </div>
+        <div class="row">
+            <span class="question">8. The activity introduces new or creative ideas.</span>
+            <div class="options" data-q="q8"></div>
+        </div>
+        <div class="row">
+            <span class="question">9. The support of the administration is evident during the activity.</span>
+            <div class="options" data-q="q9"></div>
+        </div>
+        <div class="row">
+            <span class="question">10. The support and presence of the faculty are evident during the activity.</span>
+            <div class="options" data-q="q10"></div>
+        </div>
+
+        <!-- III. INTERPERSONAL RELATIONSHIP -->
+        <div class="section-header">III. INTERPERSONAL RELATIONSHIP</div>
+        <div class="row">
+            <span class="question">11. The activity promotes social, cultural, and academic development inside/outside the campus.</span>
+            <div class="options" data-q="q11"></div>
+        </div>
+        <div class="row">
+            <span class="question">12. The activity promotes friendship, fellowship, leadership, self reliance and sense of responsibility.</span>
+            <div class="options" data-q="q12"></div>
+        </div>
+
+        <!-- IV. VENUE/FACILITIES -->
+        <div class="section-header">IV. VENUE/FACILITIES</div>
+        <div class="row">
+            <span class="question">13. The venue is conducive for the activity.</span>
+            <div class="options" data-q="q13"></div>
+        </div>
+        <div class="row">
+            <span class="question">14. Facilities used meet the expectation of the students.</span>
+            <div class="options" data-q="q14"></div>
+        </div>
+
+        <div style="margin-top:20px;">
+            <label><strong>COMMENTS:</strong></label>
+            <textarea name="comments"></textarea>
+        </div>
+
+        <div style="margin-top:15px;">
+            <label><strong>SUGGESTIONS AND RECOMMENDATIONS:</strong></label>
+            <textarea name="suggestions"></textarea>
+        </div>
+
+        <button type="submit">Submit Evaluation</button>
+    </form>
+</div>
+
+<script>
+    // Automatically generate 5-1 radio buttons for each question to keep code clean
+    document.querySelectorAll('.options').forEach(container => {
+        const qName = container.getAttribute('data-q');
+        for (let i = 5; i >= 1; i--) {
+            const label = document.createElement('label');
+            label.innerHTML = `${i}<input type="radio" name="${qName}" value="${i}" required>`;
+            container.appendChild(label);
+        }
+    });
+</script>
+
+</body>
+</html>
